@@ -25,7 +25,7 @@
 
         <div class="stats">
             <div class="stat">
-                <span class="stat-number" id="stat-projects">7</span>
+                <span class="stat-number" id="stat-projects">9</span>
                 <span class="stat-label">Projects</span>
             </div>
             <div class="stat">
@@ -47,7 +47,7 @@
             </label>
         </div>
 
-        <p class="results-note" aria-live="polite">Showing <strong id="visible-count">7</strong> projects</p>
+        <p class="results-note" aria-live="polite">Showing <strong id="visible-count">9</strong> projects</p>
 
         <section class="projects">
             <article class="project" data-category="fullstack">
@@ -67,6 +67,49 @@
                     patterns. Includes charts, contract fair-value pricing, and a scorecard that grades each prediction once the bar closes.</p>
                 <div class="project-links">
                     <a class="project-link" href="https://github.com/kwesi115/kalshi-p" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> View Code</a>
+                </div>
+            </article>
+
+            <article class="project" data-category="ai">
+                <div class="project-top">
+                    <span class="project-number"></span>
+                    <span class="project-category">AI / API</span>
+                </div>
+                <h1>Provenance Guard</h1>
+                <ul class="tech-list">
+                    <li><button class="tech-pill">Python</button></li>
+                    <li><button class="tech-pill">Flask</button></li>
+                    <li><button class="tech-pill">Groq</button></li>
+                </ul>
+                <p>Built a Flask API for a writing platform that estimates whether a submitted poem, story, or blog post was written
+                    by a person or with AI help. It combines a local stylometric signal with an LLM judgment, returns a confidence
+                    score and a plain-language label, and says "Origin unclear" when the evidence is weak, since wrongly flagging
+                    someone's own writing as AI is the worse mistake. Authors can appeal a label for human review, and every
+                    decision and appeal is written to an append-only audit log.</p>
+                <div class="project-links">
+                    <a class="project-link" href="https://github.com/kwesi115/ai201-project4-provenance-guard" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> View Code</a>
+                </div>
+            </article>
+
+            <article class="project" data-category="ai">
+                <div class="project-top">
+                    <span class="project-number"></span>
+                    <span class="project-category">AI / ML</span>
+                </div>
+                <h1>TakeMeter</h1>
+                <ul class="tech-list">
+                    <li><button class="tech-pill">Python</button></li>
+                    <li><button class="tech-pill">DistilBERT</button></li>
+                    <li><button class="tech-pill">Hugging Face</button></li>
+                    <li><button class="tech-pill">Groq</button></li>
+                </ul>
+                <p>Built a text classifier that sorts r/chess posts by their main purpose: Analysis, Question / Advice,
+                    Opinion / Discussion, or Puzzle / Tactic. I hand-reviewed a dataset of 200 real posts, fine-tuned DistilBERT on it,
+                    and compared it against a zero-shot LLM baseline on the same held-out test set. The write-up digs into where each
+                    model went wrong, like the baseline treating any question-phrased discussion post as a request for help.</p>
+                <div class="project-links">
+                    <a class="project-link primary" href="https://youtu.be/lP1PedfCuxI" target="_blank" rel="noopener"><i class="fas fa-play" aria-hidden="true"></i> Watch Demo</a>
+                    <a class="project-link" href="https://github.com/kwesi115/ai201-project3-takemeter" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> View Code</a>
                 </div>
             </article>
 
