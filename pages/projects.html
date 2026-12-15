@@ -6,6 +6,7 @@
     <title>Kwesi Michai</title>
     <link rel="stylesheet" href="../projects.css">
     <script src="script.js" defer></script>
+    <script src="../projects.js" defer></script>
     <script src="https://kit.fontawesome.com/31928542e7.js" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12" defer></script>
 </head>
@@ -17,41 +18,189 @@
             <li><a href="projects.html">Portfolio</a></li>
         </ul>
     </nav>
-    <h1 class="heading">Portfolio</h1>
-    <section class="projects">
-        <div class="project">
-            <h1>Event Analytics App</h1>
-            <h2>(Next.js, React)</h2>
-                <a href="https://github.com/kwesi115/nsbe-pointstracker" target="_blank">View Code</a>
+
+    <main class="portfolio">
+        <h1 class="heading">Portfolio</h1>
+        <p class="subheading">AI agents, full-stack apps, and data dashboards I've built. Filter by type, search by name, or click a technology to find every project that uses it.</p>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-number" id="stat-projects">7</span>
+                <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" id="stat-techs">13</span>
+                <span class="stat-label">Technologies</span>
+            </div>
         </div>
-        <div class="project">
-            <h1>Flixx Movie Site</h1>
-            <h2>(JavaScript, HTML, CSS)</h2>
-            <p>Developed Flixx, an IMDb-style website using vanilla CSS and
-                JavaScript. Integrated The Movie Database (TMDb) API for dynamic movie data, including search functionality,
-                movie details, and user ratings. Ensured a clean, responsive design for a seamless user experience</p>
-                <a href="https://kwesi115.github.io/flixx/" target="_blank">View Project</a>
-                <a href="https://github.com/kwesi115/flixx" target="_blank">View Code</a>
+
+        <div class="toolbar">
+            <div class="filters" role="group" aria-label="Filter projects">
+                <button class="filter-chip is-active" data-filter="all" aria-pressed="true">All <span class="chip-count"></span></button>
+                <button class="filter-chip" data-filter="ai" aria-pressed="false">AI <span class="chip-count"></span></button>
+                <button class="filter-chip" data-filter="fullstack" aria-pressed="false">Full Stack <span class="chip-count"></span></button>
+                <button class="filter-chip" data-filter="web" aria-pressed="false">Web Apps <span class="chip-count"></span></button>
+            </div>
+            <label class="search">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                <input type="search" id="project-search" placeholder="Search projects or tech..." aria-label="Search projects">
+            </label>
         </div>
-        <div class="project">
-            <h1>ProShop</h1>
-            <h2>(MERN, (MongoDB, Express, React, Node.JS) )</h2>
-            <p> Built a full-stack eCommerce platform using the MERN stack with secure user
-                authentication. Features include dynamic product listings, a shopping cart, and a RESTful API-backed checkout,
-                ensuring a responsive and smooth user experience.</p>
-                <a href="https://github.com/kwesi115/ProShop" target="_blank">View Code</a>
+
+        <p class="results-note" aria-live="polite">Showing <strong id="visible-count">7</strong> projects</p>
+
+        <section class="projects">
+            <article class="project" data-category="fullstack">
+                <div class="project-top">
+                    <span class="project-number"></span>
+                    <span class="project-category">Full Stack</span>
+                </div>
+                <h1>BTC 15-Minute Predictor</h1>
+                <ul class="tech-list">
+                    <li><button class="tech-pill">TypeScript</button></li>
+                    <li><button class="tech-pill">React</button></li>
+                    <li><button class="tech-pill">Express</button></li>
+                </ul>
+                <p>Built a live dashboard that estimates the chance Bitcoin closes the current 15-minute bar above its open,
+                    the same yes/no question behind Kalshi's BTC up/down contracts. It pulls price data from Coinbase and Kraken
+                    through a small Express proxy and blends a volatility-based projection with recent streak and time-of-day
+                    patterns. Includes charts, contract fair-value pricing, and a scorecard that grades each prediction once the bar closes.</p>
+                <div class="project-links">
+                    <a class="project-link" href="https://github.com/kwesi115/kalshi-p" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> View Code</a>
+                </div>
+            </article>
+
+            <article class="project" data-category="ai">
+                <div class="project-top">
+                    <span class="project-number"></span>
+                    <span class="project-category">AI Agent</span>
+                </div>
+                <h1>FitFindr</h1>
+                <ul class="tech-list">
+                    <li><button class="tech-pill">Python</button></li>
+                    <li><button class="tech-pill">Groq</button></li>
+                    <li><button class="tech-pill">Gradio</button></li>
+                </ul>
+                <p>Built an AI shopping agent for secondhand clothes. You describe what you want, like "vintage graphic tee under $30",
+                    and it searches a set of mock Depop, thredUp, and Poshmark listings, suggests outfits using clothes you already own,
+                    and writes a social media caption for the look. A planning loop decides after each step whether to keep going,
+                    stop and explain what to change, or fall back to a simpler result.</p>
+                <div class="project-links">
+                    <a class="project-link primary" href="https://youtu.be/lByIPgT15yE" target="_blank" rel="noopener"><i class="fas fa-play" aria-hidden="true"></i> Watch Demo</a>
+                    <a class="project-link" href="https://github.com/kwesi115/ai201-project2-fitfindr-starter" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> View Code</a>
+                </div>
+            </article>
+
+            <article class="project" data-category="ai">
+                <div class="project-top">
+                    <span class="project-number"></span>
+                    <span class="project-category">AI / RAG</span>
+                </div>
+                <h1>The Unofficial Guide</h1>
+                <ul class="tech-list">
+                    <li><button class="tech-pill">Python</button></li>
+                    <li><button class="tech-pill">ChromaDB</button></li>
+                    <li><button class="tech-pill">Groq</button></li>
+                    <li><button class="tech-pill">Gradio</button></li>
+                </ul>
+                <p>Built a RAG (retrieval-augmented generation) app that answers questions about how students and instructors
+                    feel about AI in higher education. It splits surveys, policy notes, and research studies into chunks, stores them
+                    in a vector database, and pulls the most relevant ones to answer each question. Answers stay grounded in those
+                    documents, list their sources, and the app declines to answer when nothing relevant is found.</p>
+                <div class="project-links">
+                    <a class="project-link primary" href="https://youtu.be/3CfJSxgnXX4" target="_blank" rel="noopener"><i class="fas fa-play" aria-hidden="true"></i> Watch Demo</a>
+                    <a class="project-link" href="https://github.com/kwesi115/ai201-project1-unofficial-guide-starter" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> View Code</a>
+                </div>
+            </article>
+
+            <article class="project" data-category="fullstack">
+                <div class="project-top">
+                    <span class="project-number"></span>
+                    <span class="project-category">Full Stack</span>
+                </div>
+                <h1>NSBE Points Tracker</h1>
+                <ul class="tech-list">
+                    <li><button class="tech-pill">Next.js</button></li>
+                    <li><button class="tech-pill">React</button></li>
+                    <li><button class="tech-pill">TypeScript</button></li>
+                    <li><button class="tech-pill">PostgreSQL</button></li>
+                    <li><button class="tech-pill">Prisma</button></li>
+                </ul>
+                <p>Built the attendance and points app for Howard's NSBE chapter, replacing a shared Excel workbook. Members scan one QR code
+                    at each event, sign in, and enter a check-in code that changes every 60 seconds, and their points and leaderboard rank update
+                    right away. Officers get an admin dashboard to run events, manage the roster, verify memberships, award bonuses, and export
+                    season reports to Excel.</p>
+                <div class="project-links">
+                    <a class="project-link primary" href="https://nsbe-pointstracker.vercel.app" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Site</a>
+                    <a class="project-link" href="https://github.com/kwesi115/nsbe-pointstracker" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> View Code</a>
+                </div>
+            </article>
+
+            <article class="project" data-category="web">
+                <div class="project-top">
+                    <span class="project-number"></span>
+                    <span class="project-category">Web App</span>
+                </div>
+                <h1>Flixx Movie Site</h1>
+                <ul class="tech-list">
+                    <li><button class="tech-pill">JavaScript</button></li>
+                    <li><button class="tech-pill">HTML</button></li>
+                    <li><button class="tech-pill">CSS</button></li>
+                </ul>
+                <p>Developed Flixx, an IMDb-style website using vanilla CSS and
+                    JavaScript. Integrated The Movie Database (TMDb) API for dynamic movie data, including search functionality,
+                    movie details, and user ratings. Ensured a clean, responsive design for a seamless user experience</p>
+                <div class="project-links">
+                    <a class="project-link primary" href="https://kwesi115.github.io/flixx/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Site</a>
+                    <a class="project-link" href="https://github.com/kwesi115/flixx" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> View Code</a>
+                </div>
+            </article>
+
+            <article class="project" data-category="fullstack">
+                <div class="project-top">
+                    <span class="project-number"></span>
+                    <span class="project-category">Full Stack</span>
+                </div>
+                <h1>ProShop</h1>
+                <ul class="tech-list">
+                    <li><button class="tech-pill">MongoDB</button></li>
+                    <li><button class="tech-pill">Express</button></li>
+                    <li><button class="tech-pill">React</button></li>
+                    <li><button class="tech-pill">Node.js</button></li>
+                </ul>
+                <p>Built a full-stack eCommerce platform using the MERN stack with secure user
+                    authentication. Features include dynamic product listings, a shopping cart, and a RESTful API-backed checkout,
+                    ensuring a responsive and smooth user experience.</p>
+                <div class="project-links">
+                    <a class="project-link" href="https://github.com/kwesi115/ProShop" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> View Code</a>
+                </div>
+            </article>
+
+            <article class="project" data-category="web">
+                <div class="project-top">
+                    <span class="project-number"></span>
+                    <span class="project-category">Web App</span>
+                </div>
+                <h1>Tracalorie 2.0</h1>
+                <ul class="tech-list">
+                    <li><button class="tech-pill">JavaScript</button></li>
+                    <li><button class="tech-pill">HTML</button></li>
+                    <li><button class="tech-pill">CSS</button></li>
+                </ul>
+                <p>Developed a calorie tracker app using JavaScript, HTML, and CSS to help users log meals, track daily calories, and view totals dynamically.
+                    Designed a responsive user interface and implemented local storage to save data between sessions. Focused on clean, modular code for easy
+                    maintenance and scalability.</p>
+                <div class="project-links">
+                    <a class="project-link primary" href="https://kwesi115.github.io/calorie_tracker_app/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Site</a>
+                    <a class="project-link" href="https://github.com/kwesi115/calorie_tracker_app.git" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> View Code</a>
+                </div>
+            </article>
+        </section>
+
+        <div class="empty-state" id="projects-empty" hidden>
+            <p>No projects match that search.</p>
+            <button id="reset-filters">Show all projects</button>
         </div>
-        
-        <div class="project">
-            <h1>Tracalorie 2.0</h1>
-            <h2>(JavaScript, HTML, CSS)</h2>
-            <p> 
-                Developed a calorie tracker app using JavaScript, HTML, and CSS to help users log meals, track daily calories, and view totals dynamically. 
-                Designed a responsive user interface and implemented local storage to save data between sessions. Focused on clean, modular code for easy 
-                maintenance and scalability.</p>
-                <a href="https://kwesi115.github.io/calorie_tracker_app/" target="_blank">View Project</a>
-                <a href="https://github.com/kwesi115/calorie_tracker_app.git" target="_blank">View Code</a>
-        </div>
-    
+    </main>
 </body>
 </html>

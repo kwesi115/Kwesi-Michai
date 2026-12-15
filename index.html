@@ -10,44 +10,66 @@
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12" defer></script>
 </head>
 <body>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
     <nav>
         <h1><a href="index.html"><span class="secondary-color">Kwesi</span> Michai</a></h1>
         <ul class="links">
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html" class="active">Home</a></li>
             <li><a href="pages/projects.html">Portfolio</a></li>
         </ul>
     </nav>
 
-    <section class="sec">
+    <main class="hero">
         <div class="container">
             <div class="intro">
-                <h2 class="top">Hi, I'm</h2>
-                <h1>Kwesi Michai,</h1>
-                <h2>And I'm <span id="typed">a developer</span></h2>
+                <h2 class="top">Hi, I'm <span class="wave" aria-hidden="true">👋</span></h2>
+                <h1><span class="name-gradient">Kwesi</span> Michai</h1>
+                <h2 class="typed-line">And I'm <span id="typed">a developer</span></h2>
+                <p class="tagline">I build AI agents, full-stack web apps, and data dashboards.</p>
             </div>
 
-            <div class="i-links">
-                <ul class="icon-links">
-                    <a href="https://www.linkedin.com/in/kwesi-michai-033090277/" target="_blank"><li><i class="fab fa-linkedin"></i></li></a>
-                    <a href="https://github.com/kwesi115" target="_blank"><li><i class="fab fa-github"></i></li></a>
-                    <a href="https://instagram.com/kw3sington" target="_blank"><li><i class="fab fa-instagram"></i></li></a>
-                </ul>
-            </div>
-
-            
-                <a href="https://drive.google.com/file/d/1-F0vDeuCS9NkMmQjGyd5_V7cMTd0GWzl/view?usp=sharing" target="_blank">
-                <button class="btn">
-                    <p>
-                        View Resume
-                    </p>
-                </button>
+            <div class="cta">
+                <a class="btn magnetic" href="https://drive.google.com/file/d/1-F0vDeuCS9NkMmQjGyd5_V7cMTd0GWzl/view?usp=sharing" target="_blank" rel="noopener">
+                    <i class="fas fa-file-alt" aria-hidden="true"></i> View Resume
                 </a>
+                <a class="btn btn-outline magnetic" href="pages/projects.html">
+                    See My Work <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <ul class="icon-links">
+                <li><a href="https://www.linkedin.com/in/kwesi-michai-033090277/" target="_blank" rel="noopener" aria-label="LinkedIn" data-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                <li><a href="https://github.com/kwesi115" target="_blank" rel="noopener" aria-label="GitHub" data-label="GitHub"><i class="fab fa-github"></i></a></li>
+                <li><a href="https://instagram.com/kw3sington" target="_blank" rel="noopener" aria-label="Instagram" data-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+            </ul>
         </div>
 
         <div class="img">
-            <img src="images/IMG_5703.JPG" alt="">
+            <div class="photo-wrap" id="photo">
+                <div class="photo-ring"></div>
+                <img src="images/IMG_5703.JPG" alt="Kwesi Michai">
+                <span class="float-chip chip-1"><i class="fab fa-react" aria-hidden="true"></i> React</span>
+                <span class="float-chip chip-2"><i class="fab fa-python" aria-hidden="true"></i> Python</span>
+                <span class="float-chip chip-3"><i class="fab fa-node-js" aria-hidden="true"></i> Node.js</span>
+            </div>
         </div>
+    </main>
 
-    </section>
+    <div class="marquee" aria-label="Technologies I work with">
+        <div class="marquee-track">
+            <ul>
+                <li>TypeScript</li><li>React</li><li>Next.js</li><li>Node.js</li><li>Express</li>
+                <li>MongoDB</li><li>PostgreSQL</li><li>Prisma</li><li>Python</li><li>ChromaDB</li>
+                <li>Groq</li><li>Gradio</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+            </ul>
+            <ul aria-hidden="true">
+                <li>TypeScript</li><li>React</li><li>Next.js</li><li>Node.js</li><li>Express</li>
+                <li>MongoDB</li><li>PostgreSQL</li><li>Prisma</li><li>Python</li><li>ChromaDB</li>
+                <li>Groq</li><li>Gradio</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+            </ul>
+        </div>
+    </div>
 </body>
 </html>
